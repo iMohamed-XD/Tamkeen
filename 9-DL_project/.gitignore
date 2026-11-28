@@ -1,2 +1,4 @@
 /data/*
 /data copy/*
+/data_web/*
+.env

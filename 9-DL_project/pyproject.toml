@@ -20,11 +20,14 @@ dependencies = [
     "pandas>=3.1.1",
     "pillow>=13.0.0",
     "pillow-heif>=1.9.0",
+    "primp>=2.0.1",
+    "python-dotenv>=1.2.4",
     "requests>=2.34.2",
     "scikit-learn>=1.9.1",
     "tensorflow>=2.21.0",
     "tensorflow-datasets>=4.9.10",
     "ultralytics>=8.4.219",
+    "yt-dlp>=2026.11.23",
 ]
 
 [project.scripts]
