@@ -1,7 +1,7 @@
 from pathlib import Path
 import uuid
 
-DATA_DIR = Path("C:\\Tamkeen\\9-DL_project\\data")          # path to your data folder
+DATA_DIR = Path("C:\\Tamkeen\\9-DL_project\\data_copy")          # path to your data folder
 SEPARATOR = "_"                  # "pencil_1"; use " " for "pencil 1"
 EXTS = {".jpg", ".jpeg", ".png", ".webp", ".bmp", ".gif", ".heif", ".tiff", ".tif"}  # file extensions to rename
 DRY_RUN = False                   # set to False to actually rename

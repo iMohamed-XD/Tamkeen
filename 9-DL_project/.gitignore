@@ -1,5 +1,7 @@
 /data/*
 /data_copy/*
+/data_copy - Copy/*
+/dataset/*
 /data_web/*
 /data_clean/*
 /webcam_clean/*
