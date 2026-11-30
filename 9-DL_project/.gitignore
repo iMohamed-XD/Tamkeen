@@ -6,4 +6,5 @@
 /data_clean/*
 /webcam_clean/*
 /webcam_test/*
+/runs/*
 .env
