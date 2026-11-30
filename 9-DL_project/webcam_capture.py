@@ -16,10 +16,10 @@ while True:
     if not ok:
         print("Camera read failed")
         break
-    view = frame.copy()
+    view = cv2.flip(frame, 1)          # mirrored preview, feels natural like a mirror
     cv2.putText(view, f"saved: {n}  (S=save, Q=quit)", (10, 30),
                 cv2.FONT_HERSHEY_SIMPLEX, 0.8, (0, 255, 0), 2)
-    cv2.imshow("webcam capture", view)         # overlay is only on the preview
+    cv2.imshow("webcam capture", view)        # overlay is only on the preview
     key = cv2.waitKey(1) & 0xFF
     if key == ord("s"):
         n += 1

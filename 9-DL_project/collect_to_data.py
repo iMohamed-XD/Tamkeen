@@ -1,8 +1,8 @@
 from pathlib import Path
 import hashlib, shutil
 
-WEB = Path(r"C:\Tamkeen\9-DL_project\data_web")
-DATA = Path(r"C:\Tamkeen\9-DL_project\data")
+WEB = Path(r"C:\Tamkeen\9-DL_project\webcam_test")   # where webcam_capture.py saves frames
+DATA = Path(r"C:\Tamkeen\9-DL_project\webcam_clean")   # where the collected data will be stored
 CLASSES = ["pen", "pencil", "marker", "ruler", "sharpener", "eraser"]   # unindexed/other excluded
 EXTS = {".jpg", ".jpeg", ".png", ".webp", ".bmp", ".heic", ".heif", ".tif", ".tiff"}
 DRY_RUN = False          # set to False after reading the printed summary
