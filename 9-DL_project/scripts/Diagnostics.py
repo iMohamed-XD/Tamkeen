@@ -1,7 +1,7 @@
 from pathlib import Path
 from collections import Counter
 
-root = Path(r"C:\Tamkeen\9-DL_project\dataset")
+root = Path(r"C:\Tamkeen\9-DL_project\dataset_new\train")
 names = ['eraser', 'marker', 'pen', 'pencil', 'ruler', 'sharpener']
 
 for split in ["train", "valid", "test"]:
