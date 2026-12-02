@@ -5,8 +5,8 @@ import imagehash
 
 pillow_heif.register_heif_opener()  # lets Pillow open .heic/.heif
 
-SRC_DIR = Path(r"C:\Tamkeen\9-DL_project\webcam_test")        # originals (read-only use)
-OUT_DIR = Path(r"C:\Tamkeen\9-DL_project\webcam_clean")  # cleaned copies
+SRC_DIR = Path(r"C:\Tamkeen\9-DL_project\data\new_data")
+OUT_DIR = Path(r"C:\Tamkeen\9-DL_project\data\new_data_clean")  # cleaned copies
 EXTS = {".jpg", ".jpeg", ".png", ".webp", ".bmp", ".heic", ".heif", ".tif", ".tiff"}
 MAX_SIDE = 1280        # long side after resize (never upscales)
 JPEG_QUALITY = 95
