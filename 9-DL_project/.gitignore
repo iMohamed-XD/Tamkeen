@@ -3,6 +3,7 @@
 /data_copy - Copy/*
 /dataset_B/*
 /dataset/*
+/dataset_new/*
 /data_web/*
 /data_clean/*
 /webcam_clean/*
@@ -10,3 +11,4 @@
 /runs/*
 .env
 StationeryV2.v1i.yolo26.zip
+StationeryV2.v1i.yolo26.zip.bak
