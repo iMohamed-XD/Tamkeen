@@ -61,7 +61,7 @@ uv run python -c "import torch; print(torch.__version__, torch.cuda.is_available
 
 ### 2.3 Get the dataset
 
-The images are **not stored in git** (`dataset*/`, `data*/` and `*.zip` are gitignored). The final YOLO26-format export (Roboflow v6, `aug3_n960v2`, about 150 MB) is published as a **GitHub Release asset**, because GitHub blocks regular files over 100 MiB.
+The images are **not stored in git** (`dataset*/`, `data*/` and `*.zip` are gitignored). The final YOLO26-format export (Roboflow v6, `aug3_n960v2`, 2,169 train / 141 valid / 124 test images, about 150 MB) is published as the **GitHub Release asset** [`StationeryV2.v6i.yolo26.zip` (release v1.0)](https://github.com/iMohamed-XD/Deep_learing_project/releases/tag/v1.0), because GitHub blocks regular files over 100 MiB.
 
 ```bash
 uv run scripts/download_dataset.py
@@ -83,7 +83,7 @@ If you only want to retrain or evaluate, download the dataset and skip to 2.5. S
 
 ```bash
 # zip the Roboflow export (the folder that contains data.yaml)
-gh release create v1.1 stationery_dataset_v7.zip --title "Dataset v7" --notes "Roboflow v7 export, YOLO26 format"
+gh release create v1.1 StationeryV2.v7i.yolo26.zip --title "Dataset v7" --notes "Roboflow v7 export, YOLO26 format"
 ```
 
 Then update `URL` in `scripts/download_dataset.py`. Each release file must be under 2 GiB; there is no total size or bandwidth limit.

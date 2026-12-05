@@ -2,8 +2,8 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-# GitHub Release asset (confirm user/repo and tag match your release)
-URL = "https://github.com/iMohamed-XD/Deep_learing_project/releases/download/v1.0/stationery_dataset_v6.zip"
+# GitHub Release asset (release v1.0, Dataset v6)
+URL = "https://github.com/iMohamed-XD/Deep_learing_project/releases/download/v1.0/StationeryV2.v6i.yolo26.zip"
 DST = Path(r"C:\Tamkeen\9-DL_project\dataset")      # same location the other scripts expect
 NAMES = ["eraser", "marker", "pen", "pencil", "ruler", "sharpener"]
 
