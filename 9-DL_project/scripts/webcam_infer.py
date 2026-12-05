@@ -23,7 +23,7 @@ print(f"device: {'GPU ' + torch.cuda.get_device_name(0) if use_gpu else 'CPU'}")
 model = YOLO(WEIGHTS)
 print("classes:", model.names)
 
-cap = cv2.VideoCapture(CAM_INDEX, cv2.CAP_DSHOW)   # CAP_DSHOW: same backend as your webcam_capture.py
+cap = cv2.VideoCapture(CAM_INDEX, cv2.CAP_DSHOW)   # CAP_DSHOW: same backend as webcam_capture.py
 cap.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
 cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)
 if not cap.isOpened():
